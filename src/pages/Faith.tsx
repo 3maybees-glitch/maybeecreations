@@ -1,5 +1,7 @@
 import { CategoryPageLayout, CategorySection } from "@/components/CategoryPageLayout";
 import { BibleMapCard } from "@/components/BibleMapCard";
+import { CardDeckPromo } from "@/components/CardDeckPromo";
+import { faithSoulExplorerCardDeck } from "@/data/cardDecks";
 import { Button } from "@/components/ui/button";
 import { ExternalLink } from "lucide-react";
 import { categories } from "@/data/categories";
@@ -31,6 +33,14 @@ const Faith = () => {
       category={meta}
       intro="Scripture-rooted educational discovery world maps and Soul Explorer guides — Creatively Crafted for families and students."
     >
+      <CategorySection eyebrow="Soul Explorer Collection" title="Card Deck">
+        <p className="text-center text-base md:text-lg text-muted-foreground italic max-w-3xl mx-auto -mt-4 mb-8">
+          Hold Scripture in your hands with a printed deck you can shuffle, deal, and study
+          alongside your printable study maps.
+        </p>
+        <CardDeckPromo deck={faithSoulExplorerCardDeck} />
+      </CategorySection>
+
       <CategorySection
         eyebrow="Soul Explorer Collection"
         title="Bible Book Category World Maps"
