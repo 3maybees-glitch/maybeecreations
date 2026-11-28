@@ -1,5 +1,7 @@
 import { CategoryPageLayout, CategorySection } from "@/components/CategoryPageLayout";
+import { CardDeckPromo } from "@/components/CardDeckPromo";
 import { FreedomMapCard } from "@/components/FreedomMapCard";
+import { freedomLibertyExplorerCardDeck } from "@/data/cardDecks";
 import { Button } from "@/components/ui/button";
 import { ExternalLink } from "lucide-react";
 import { categories } from "@/data/categories";
@@ -51,6 +53,14 @@ const Freedom = () => {
       category={meta}
       intro="Liberty Explorer educational discovery world maps celebrating civics, history, and self-governance — Creatively Crafted from original ideas."
     >
+      <CategorySection eyebrow="Liberty Explorer Collection" title="Card Deck">
+        <p className="text-center text-base md:text-lg text-muted-foreground italic max-w-3xl mx-auto -mt-4 mb-8">
+          Carry the American liberty story in a printed deck you can pass around the table and
+          pair with printable study maps.
+        </p>
+        <CardDeckPromo deck={freedomLibertyExplorerCardDeck} />
+      </CategorySection>
+
       <CategorySection eyebrow="Liberty Explorer Collection" title="Freedom World Maps">
         <p className="text-center text-base md:text-lg text-muted-foreground italic max-w-3xl mx-auto -mt-6 mb-4">
           Fantasy cartography of American liberty — each map paired with a Liberty Explorer
