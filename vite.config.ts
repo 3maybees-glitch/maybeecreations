@@ -49,4 +49,7 @@ export default defineConfig(() => ({
       "@": path.resolve(__dirname, "./src"),
     },
   },
+  ssr: {
+    noExternal: ["react-router-dom", "@tanstack/react-query"],
+  },
 }));

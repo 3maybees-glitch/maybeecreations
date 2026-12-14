@@ -7,6 +7,7 @@ import { realms } from "@/data/realms";
 import { usePageSeo } from "@/hooks/usePageSeo";
 import { pageMeta } from "@/lib/pageMeta";
 import { SHOPIFY_SHOP_URL } from "@/lib/shopLinks";
+import { futureRealmItemList } from "@/lib/realmSeoLists";
 import { categoryPageSchemas } from "@/lib/structuredData";
 
 const meta = categories.find((c) => c.key === "future")!;
@@ -31,6 +32,7 @@ const Future = () => {
         { name: "Home", path: "/" },
         { name: "Future", path: "/future" },
       ],
+      futureRealmItemList,
     ),
   );
 

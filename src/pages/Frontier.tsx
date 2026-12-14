@@ -12,6 +12,7 @@ import {
 import { usePageSeo } from "@/hooks/usePageSeo";
 import { pageMeta } from "@/lib/pageMeta";
 import { SHOPIFY_SHOP_URL } from "@/lib/shopLinks";
+import { frontierRealmItemList } from "@/lib/realmSeoLists";
 import { categoryPageSchemas } from "@/lib/structuredData";
 import { Link } from "react-router-dom";
 
@@ -41,6 +42,7 @@ const Frontier = () => {
         { name: "Home", path: "/" },
         { name: "Frontier", path: "/frontier" },
       ],
+      frontierRealmItemList,
     ),
   );
 

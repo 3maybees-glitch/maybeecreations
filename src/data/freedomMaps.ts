@@ -1,5 +1,3 @@
-import madisonMap from "@/assets/madison-map.png";
-
 export interface FreedomMap {
   name: string;
   category: string;
@@ -56,7 +54,7 @@ export const freedomMaps: FreedomMap[] = [
     subtitle: "The World of James Madison",
     tagline:
       "Walk the story of the Constitution’s architect — public service, republican government, and civic principle.",
-    image: madisonMap,
+    image: "/maps/freedom/madison-map.png",
     url: "https://shop.maybeecreations.com/products/james-madison-history-study-map-guidebook",
     price: "$7.77",
   },

@@ -5,18 +5,14 @@ import { freedomLibertyExplorerCardDeck } from "@/data/cardDecks";
 import { Button } from "@/components/ui/button";
 import { ExternalLink } from "lucide-react";
 import { categories } from "@/data/categories";
-import { freedomMaps, freedomShopUrl } from "@/data/freedomMaps";
+import { freedomMaps } from "@/data/freedomMaps";
 import { usePageSeo } from "@/hooks/usePageSeo";
 import { pageMeta } from "@/lib/pageMeta";
 import { SHOPIFY_SHOP_URL } from "@/lib/shopLinks";
-import { SITE_URL } from "@/lib/siteCopy";
+import { freedomRealmItemList } from "@/lib/realmSeoLists";
 import { categoryPageSchemas } from "@/lib/structuredData";
 
 const meta = categories.find((c) => c.key === "freedom")!;
-
-function assetUrl(src: string) {
-  return src.startsWith("http") ? src : `${SITE_URL}${src}`;
-}
 
 const Freedom = () => {
   usePageSeo(
@@ -29,22 +25,7 @@ const Freedom = () => {
         { name: "Home", path: "/" },
         { name: "Freedom", path: "/freedom" },
       ],
-      {
-        name: "Freedom maps and printable study kits",
-        items: freedomMaps.flatMap((map) => {
-          const url = freedomShopUrl(map);
-          if (!url) return [];
-          const images = [map.image, map.mapImage].filter((src): src is string => Boolean(src)).map(assetUrl);
-          return [
-            {
-              name: map.name,
-              url,
-              description: map.tagline,
-              image: images.length > 1 ? images : images[0],
-            },
-          ];
-        }),
-      },
+      freedomRealmItemList,
     ),
   );
 

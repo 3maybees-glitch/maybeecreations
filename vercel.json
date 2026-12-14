@@ -5,8 +5,5 @@
     { "source": "/fans", "destination": "/", "permanent": true },
     { "source": "/fans/:path*", "destination": "/", "permanent": true },
     { "source": "/stories/san-francisco-giants-legend-land", "destination": "/stories", "permanent": true }
-  ],
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

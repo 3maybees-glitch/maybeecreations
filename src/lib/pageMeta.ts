@@ -3,18 +3,16 @@ import {
   DEFAULT_DESCRIPTION,
   HOME_TITLE_FULL,
   OG_DESCRIPTION,
-  SEO_PHRASE,
   SITE_NAME,
   SITE_URL,
 } from "@/lib/siteCopy";
 
 export { SITE_NAME, SITE_URL, DEFAULT_DESCRIPTION, OG_DESCRIPTION, HOME_TITLE_FULL };
 
-export const DEFAULT_OG_IMAGE =
-  "https://www.maybeecreations.com/maps/future/chatgpt.png";
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/maps/future/chatgpt.png`;
 
 export const STATIC_OG_IMAGE_ALT =
-  "Maybee Creations — Creatively Crafted educational discovery world maps for faith, freedom, frontier, farlands, and the future";
+  "Maybee Creations printable study maps for faith, freedom, frontier, farlands, and the future";
 
 export interface PageMeta {
   title: string;
@@ -31,85 +29,109 @@ export interface PageMeta {
 export const pageMeta: Record<string, PageMeta> = {
   home: {
     title: HOME_TITLE_FULL,
-    description: DEFAULT_DESCRIPTION,
+    description:
+      "Printable study maps and adventure guides across Faith, Freedom, Frontier, Farlands, and Future. Laminate them for repeated use.",
     path: "/",
   },
   faith: {
-    title: `Faith — ${SEO_PHRASE} & Soul Explorer Guides | ${SITE_NAME}`,
+    title: "Soul Explorer Bible Study Maps | Maybee",
     description:
-      "Creatively Crafted Bible book category and Life Of character educational discovery world maps with Soul Explorer adventure guides for families and students.",
+      "Printable Soul Explorer Bible book maps and Life Of character study maps with adventure guidebooks for homeschool and family study.",
     path: "/faith",
   },
   freedom: {
-    title: `Freedom — Liberty Explorer ${SEO_PHRASE} | ${SITE_NAME}`,
+    title: "Liberty Explorer Civics Study Maps | Maybee",
     description:
-      "Creatively Crafted Liberty Explorer educational discovery world maps celebrating civics, founding figures, and American and world history, plus Freedom Explorer printable study maps of U.S. military service.",
+      "Printable Liberty Explorer civics and history maps plus Freedom Explorer military study maps celebrating American and world liberty.",
     path: "/freedom",
   },
   frontier: {
-    title: `Frontier — Frontier Explorer ${SEO_PHRASE} | ${SITE_NAME}`,
+    title: "Frontier Explorer Study Maps | Maybee",
     description:
-      "Creatively Crafted Frontier Explorer maps of Einstein, the Odyssey, Mozart, Shakespeare, Tesla, and more — science, literature, music, faith, and liberty.",
+      "Printable Frontier Explorer maps of Einstein, the Odyssey, Mozart, Shakespeare, Tesla, missionary lives, and founding voices.",
     path: "/frontier",
   },
   farlands: {
-    title: `Farlands — Farlands Explorer ${SEO_PHRASE} | ${SITE_NAME}`,
+    title: "Farlands Country Study Map Kits | Maybee",
     description:
-      "Fifty Farlands Explorer country kits — illustrated fantasy maps, guidebooks, and audio tours. Creatively Crafted educational discovery world maps.",
+      "Fifty Farlands Explorer country kits — illustrated printable study maps, guidebooks, and audio tours for young explorers.",
     path: "/farlands",
   },
   future: {
-    title: `Future — Tomorrow Explorer ${SEO_PHRASE} | ${SITE_NAME}`,
+    title: "Tomorrow Explorer AI Study Maps | Maybee",
     description:
-      "Ten Creatively Crafted Tomorrow Explorer AI educational discovery world maps paired with Adventure Pack tutorials for ChatGPT, Claude, Gemini, and more.",
+      "Printable Tomorrow Explorer AI realm maps with Adventure Pack tutorials for ChatGPT, Claude, Gemini, Perplexity, and more.",
     path: "/future",
   },
   stories: {
-    title: `Stories — The Story Behind the Map | ${SITE_NAME}`,
+    title: "Map Stories & Essays | Maybee Creations",
     description:
-      "Storytime essays on the history, meaning, and joy of Maybee Creations maps and guides — Faith, Freedom, Frontier, Farlands, and the Future.",
+      "Essays on the history, meaning, and joy behind Maybee Creations printable study maps across all five realms.",
     path: "/stories",
   },
   privacy: {
-    title: `Privacy Policy | ${SITE_NAME}`,
-    description: `Privacy policy for ${SITE_NAME} ${SEO_PHRASE.toLowerCase()} and digital products.`,
+    title: "Privacy Policy | Maybee Creations",
+    description: `How ${SITE_NAME} handles your data when you browse or purchase printable study maps.`,
     path: "/privacy",
   },
   terms: {
-    title: `Terms of Service | ${SITE_NAME}`,
-    description: `Terms of service for ${SITE_NAME} ${SEO_PHRASE.toLowerCase()} and instant digital downloads.`,
+    title: "Terms of Service | Maybee Creations",
+    description: `Terms for using ${SITE_NAME} and purchasing instant digital study map downloads.`,
     path: "/terms",
   },
   refund: {
-    title: `Refund Policy | ${SITE_NAME}`,
-    description: `Refund policy for ${SITE_NAME} instant digital map and guidebook downloads.`,
+    title: "Refund Policy | Maybee Creations",
+    description: `Refund policy for ${SITE_NAME} instant digital printable study map and guidebook downloads.`,
     path: "/refund",
   },
   shipping: {
-    title: `Shipping Policy | ${SITE_NAME}`,
-    description: `Shipping and delivery policy for ${SITE_NAME} instant digital downloads. No physical shipping.`,
+    title: "Shipping Policy | Maybee Creations",
+    description: `Digital delivery policy for ${SITE_NAME} printable study maps. No physical shipping.`,
     path: "/shipping",
   },
   contact: {
-    title: `Contact | ${SITE_NAME}`,
-    description: `Contact Maybee Creations for shop help, missing downloads, refunds, and map requests.`,
+    title: "Contact | Maybee Creations",
+    description: "Contact Maybee Creations for shop help, missing downloads, refunds, and map requests.",
     path: "/contact",
   },
   sitemap: {
-    title: `Sitemap | ${SITE_NAME}`,
-    description: "Complete guide to every page on maybeecreations.com.",
+    title: "Sitemap | Maybee Creations",
+    description: "Guide to pages on www.maybeecreations.com.",
     path: "/sitemap",
   },
   requestMap: {
-    title: `Request a Map — Chart the Next Expedition | ${SITE_NAME}`,
+    title: "Request a Printable Study Map | Maybee",
     description:
-      "Submit your idea for the next Maybee Creations educational discovery world map. Browse the public Mapmaker's Ledger of approved community requests across Faith, Freedom, Farlands, and Future.",
+      "Suggest the next Maybee Creations printable study map and browse the public Mapmaker's Ledger of community ideas.",
     path: "/request-a-map",
   },
   notFound: {
-    title: `Page Not Found | ${SITE_NAME}`,
-    description: DEFAULT_DESCRIPTION,
-    path: "/",
+    title: "Page Not Found | Maybee Creations",
+    description: "This page could not be found on Maybee Creations.",
+    path: "/404",
     noindex: true,
+  },
+  jesusWept: {
+    title: "Jesus Wept App | Maybee Creations",
+    description:
+      "Jesus Wept is a Scripture reflection app from Maybee Creations with two-word Bible phrases and watercolor art.",
+    path: "/jesus-wept",
+  },
+  jesusWeptSupport: {
+    title: "Jesus Wept Support | Maybee Creations",
+    description: "Support, FAQs, and contact options for the Jesus Wept app by Maybee Creations.",
+    path: "/jesus-wept/support",
+  },
+  intellicity: {
+    title: "Intellicity App | Maybee Creations",
+    description:
+      "Intellicity maps strategic cities with intelligence profiles — a Maybee Creations companion app for explorers.",
+    path: "/intellicity",
+  },
+  snackers: {
+    title: "Snackers App | Maybee Creations",
+    description:
+      "Snackers helps families choose nourishing food with encouragement — a Maybee Creations nutrition companion app.",
+    path: "/snackers",
   },
 };
