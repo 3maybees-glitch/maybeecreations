@@ -79,6 +79,29 @@ export function webPageSchema({
   };
 }
 
+export function collectionPageSchema({
+  title,
+  description,
+  path,
+}: {
+  title: string;
+  description: string;
+  path: string;
+}) {
+  const url = absoluteUrl(path);
+
+  return {
+    "@type": "CollectionPage",
+    "@id": `${url}#webpage`,
+    url,
+    name: title,
+    description,
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    about: { "@id": `${SITE_URL}/#organization` },
+    inLanguage: "en-US",
+  };
+}
+
 export function breadcrumbSchema(items: BreadcrumbItem[]) {
   return {
     "@type": "BreadcrumbList",
@@ -185,7 +208,7 @@ export function categoryPageSchemas(
   return buildGraph([
     organizationSchema(),
     webSiteSchema(),
-    webPageSchema({ title, description, path }),
+    collectionPageSchema({ title, description, path }),
     breadcrumbSchema(breadcrumb),
     ...(list ? [itemListSchema(list.name, list.items)] : []),
   ]);
@@ -216,9 +239,9 @@ export function storiesIndexSchemas() {
     organizationSchema(),
     webSiteSchema(),
     webPageSchema({
-      title: `Stories — The Story Behind the Map | ${SITE_NAME}`,
+      title: "Map Stories & Essays | Maybee Creations",
       description:
-        "Storytime essays on the history, meaning, and joy of Maybee Creations maps and guides — Faith, Freedom, Frontier, Farlands, and the Future.",
+        "Essays on the history, meaning, and joy behind Maybee Creations printable study maps across all five realms.",
       path: "/stories",
     }),
     breadcrumbSchema([

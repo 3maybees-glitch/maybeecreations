@@ -10,6 +10,7 @@ import { lifeOfMaps } from "@/data/lifeOfMaps";
 import { usePageSeo } from "@/hooks/usePageSeo";
 import { pageMeta } from "@/lib/pageMeta";
 import { SHOPIFY_SHOP_URL } from "@/lib/shopLinks";
+import { faithRealmItemList } from "@/lib/realmSeoLists";
 import { categoryPageSchemas } from "@/lib/structuredData";
 
 const meta = categories.find((c) => c.key === "faith")!;
@@ -25,6 +26,7 @@ const Faith = () => {
         { name: "Home", path: "/" },
         { name: "Faith", path: "/faith" },
       ],
+      faithRealmItemList,
     ),
   );
 

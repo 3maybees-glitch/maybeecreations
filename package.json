@@ -7,7 +7,7 @@
     "predev": "npx tsx scripts/generate-sitemap.ts",
     "dev": "vite",
     "prebuild": "npx tsx scripts/generate-sitemap.ts",
-    "build": "vite build",
+    "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist/server && npx tsx scripts/prerender.ts",
     "build:dev": "vite build --mode development",
     "check:shop-links": "node scripts/check-shop-links.mjs",
     "lint": "eslint .",

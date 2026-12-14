@@ -12,6 +12,7 @@ import {
 } from "@/data/farlandsMaps";
 import { usePageSeo } from "@/hooks/usePageSeo";
 import { pageMeta } from "@/lib/pageMeta";
+import { farlandsRealmItemList } from "@/lib/realmSeoLists";
 import { categoryPageSchemas } from "@/lib/structuredData";
 import { cn } from "@/lib/utils";
 
@@ -38,6 +39,7 @@ const Farlands = () => {
         { name: "Home", path: "/" },
         { name: "Farlands", path: "/farlands" },
       ],
+      farlandsRealmItemList,
     ),
   );
 

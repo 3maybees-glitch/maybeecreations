@@ -4,36 +4,37 @@ import { writeFileSync } from "fs"
 import { resolve } from "path"
 import { stories } from "../src/data/stories"
 
-const BASE_URL = "https://maybeecreations.com"
+const BASE_URL = "https://www.maybeecreations.com"
+const BUILD_DATE = "2026-12-14"
 
 interface SitemapEntry {
   path: string
-  lastmod?: string
+  lastmod: string
   changefreq?: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never"
   priority?: string
 }
 
 const entries: SitemapEntry[] = [
-  { path: "/", changefreq: "weekly", priority: "1.0" },
-  { path: "/faith", changefreq: "weekly", priority: "0.9" },
+  { path: "/", changefreq: "weekly", priority: "1.0", lastmod: BUILD_DATE },
+  { path: "/faith", changefreq: "weekly", priority: "0.9", lastmod: BUILD_DATE },
   { path: "/freedom", changefreq: "weekly", priority: "0.9", lastmod: "2026-11-02" },
-  { path: "/frontier", changefreq: "weekly", priority: "0.9" },
+  { path: "/frontier", changefreq: "weekly", priority: "0.9", lastmod: BUILD_DATE },
   { path: "/farlands", changefreq: "weekly", priority: "0.9", lastmod: "2026-10-02" },
-  { path: "/future", changefreq: "weekly", priority: "0.9" },
-  { path: "/stories", changefreq: "weekly", priority: "0.8" },
-  { path: "/request-a-map", changefreq: "weekly", priority: "0.8" },
+  { path: "/future", changefreq: "weekly", priority: "0.9", lastmod: BUILD_DATE },
+  { path: "/stories", changefreq: "weekly", priority: "0.8", lastmod: BUILD_DATE },
+  { path: "/request-a-map", changefreq: "weekly", priority: "0.8", lastmod: BUILD_DATE },
+  { path: "/jesus-wept", changefreq: "monthly", priority: "0.6", lastmod: BUILD_DATE },
+  { path: "/jesus-wept/support", changefreq: "monthly", priority: "0.5", lastmod: BUILD_DATE },
+  { path: "/intellicity", changefreq: "monthly", priority: "0.6", lastmod: BUILD_DATE },
+  { path: "/snackers", changefreq: "monthly", priority: "0.6", lastmod: BUILD_DATE },
   ...stories.map((story) => ({
     path: `/stories/${story.slug}`,
     changefreq: "monthly" as const,
     priority: "0.7",
     lastmod: story.publishedAt,
   })),
-  { path: "/sitemap", changefreq: "monthly", priority: "0.5" },
-  { path: "/privacy", changefreq: "yearly", priority: "0.3" },
-  { path: "/terms", changefreq: "yearly", priority: "0.3" },
-  { path: "/refund", changefreq: "yearly", priority: "0.3" },
-  { path: "/shipping", changefreq: "yearly", priority: "0.3" },
-  { path: "/contact", changefreq: "yearly", priority: "0.3" },
+  { path: "/shipping", changefreq: "yearly", priority: "0.3", lastmod: BUILD_DATE },
+  { path: "/contact", changefreq: "yearly", priority: "0.3", lastmod: BUILD_DATE },
 ]
 
 function generateSitemap(entries: SitemapEntry[]) {
@@ -41,7 +42,7 @@ function generateSitemap(entries: SitemapEntry[]) {
     [
       `  <url>`,
       `    <loc>${BASE_URL}${e.path}</loc>`,
-      e.lastmod ? `    <lastmod>${e.lastmod}</lastmod>` : null,
+      `    <lastmod>${e.lastmod}</lastmod>`,
       e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
       e.priority ? `    <priority>${e.priority}</priority>` : null,
       `  </url>`,

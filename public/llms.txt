@@ -2,17 +2,17 @@
 
 > Creatively Crafted educational discovery world maps and adventure guides for faith, freedom, frontier, farlands, and the AI future.
 
-Maybee Creations (https://maybeecreations.com) is a digital creation studio that makes printable study maps paired with adventure guidebooks. Laminate a map for repeated use. Products span five realms: Faith (Soul Explorer Bible maps), Freedom (Liberty Explorer civics maps), Frontier (Frontier Explorer science, literature, music, missionary, and liberty maps), Farlands (Farlands Explorer country map kits), and Future (Tomorrow Explorer AI learning maps).
+Maybee Creations (https://www.maybeecreations.com) is a digital creation studio that makes printable study maps paired with adventure guidebooks. Laminate a map for repeated use. Products span five realms: Faith (Soul Explorer Bible maps), Freedom (Liberty Explorer civics maps), Frontier (Frontier Explorer science, literature, music, missionary, and liberty maps), Farlands (Farlands Explorer country map kits), and Future (Tomorrow Explorer AI learning maps).
 
 ## Primary pages
 
-- [Home](https://maybeecreations.com/): Overview of all five realms and downloadable educational maps
-- [Faith](https://maybeecreations.com/faith): Soul Explorer Bible book category maps, Life Of character maps, and adventure guides
-- [Freedom](https://maybeecreations.com/freedom): Liberty Explorer civics, founding figures, and American history maps
-- [Frontier](https://maybeecreations.com/frontier): Frontier Explorer maps of Einstein, the Odyssey, Mozart, Shakespeare, Tesla, and more
-- [Farlands](https://maybeecreations.com/farlands): Farlands Explorer gallery of 50 country kits. Each kit is an illustrated study map, guidebook, and audio tour ($7.77): Argentina, Australia, Austria, Brazil, Cambodia, Canada, China, Czech Republic, Denmark, Egypt, Ethiopia, France, Germany, Greece, Guatemala, Iceland, India, Indonesia, Iran (Persia), Iraq, Ireland, Israel, Italy, Japan, Jordan, Kenya, Mali, Mexico, Mongolia, Morocco, Nepal, Netherlands, New Zealand, Norway, Peru, Poland, Portugal, Russia, Saudi Arabia, South Africa, South Korea, Spain, Sweden, Switzerland, Thailand, Turkey, United Kingdom, United States, Uzbekistan, and Vietnam
-- [Future](https://maybeecreations.com/future): Tomorrow Explorer AI realm maps with Adventure Pack tutorials
-- [Stories](https://maybeecreations.com/stories): Essays on the history and meaning behind the maps
+- [Home](https://www.maybeecreations.com/): Overview of all five realms and downloadable educational maps
+- [Faith](https://www.maybeecreations.com/faith): Soul Explorer Bible book category maps, Life Of character maps, and adventure guides
+- [Freedom](https://www.maybeecreations.com/freedom): Liberty Explorer civics, founding figures, and American history maps
+- [Frontier](https://www.maybeecreations.com/frontier): Frontier Explorer maps of Einstein, the Odyssey, Mozart, Shakespeare, Tesla, and more
+- [Farlands](https://www.maybeecreations.com/farlands): Farlands Explorer gallery of 50 country kits. Each kit is an illustrated study map, guidebook, and audio tour ($7.77): Argentina, Australia, Austria, Brazil, Cambodia, Canada, China, Czech Republic, Denmark, Egypt, Ethiopia, France, Germany, Greece, Guatemala, Iceland, India, Indonesia, Iran (Persia), Iraq, Ireland, Israel, Italy, Japan, Jordan, Kenya, Mali, Mexico, Mongolia, Morocco, Nepal, Netherlands, New Zealand, Norway, Peru, Poland, Portugal, Russia, Saudi Arabia, South Africa, South Korea, Spain, Sweden, Switzerland, Thailand, Turkey, United Kingdom, United States, Uzbekistan, and Vietnam
+- [Future](https://www.maybeecreations.com/future): Tomorrow Explorer AI realm maps with Adventure Pack tutorials
+- [Stories](https://www.maybeecreations.com/stories): Essays on the history and meaning behind the maps
 - [Shop](https://shop.maybeecreations.com): Shopify storefront for Faith, Freedom, Frontier, Farlands, and Future printable map downloads
 - [Farlands collection](https://shop.maybeecreations.com/collections/farlands): Shopify Farlands realm collection
 
@@ -22,9 +22,9 @@ Educational discovery world maps are printable study maps paired with guidebooks
 
 ## Stories (blog)
 
-- [Why We Map Stories](https://maybeecreations.com/stories/why-we-map-stories)
-- [James Madison and the Map of Self-Government](https://maybeecreations.com/stories/james-madison-father-of-the-constitution)
-- [Two Hundred Fifty Years of the American Story](https://maybeecreations.com/stories/america-250-discovery-map)
+- [Why We Map Stories](https://www.maybeecreations.com/stories/why-we-map-stories)
+- [James Madison and the Map of Self-Government](https://www.maybeecreations.com/stories/james-madison-father-of-the-constitution)
+- [Two Hundred Fifty Years of the American Story](https://www.maybeecreations.com/stories/america-250-discovery-map)
 
 ## Audience
 
@@ -32,15 +32,15 @@ Families, homeschoolers, K-12 students, civics teachers, science and literature 
 
 ## Contact & legal
 
-- Website: https://maybeecreations.com
+- Website: https://www.maybeecreations.com
 - Store: https://shop.maybeecreations.com (shop.maybeecreations.com)
 - X: https://x.com/MaybeeCreation
 - YouTube: https://youtube.com/@maybeecreations
 - LinkedIn: https://www.linkedin.com/company/maybee-creations
 - Pinterest: https://www.pinterest.com/maybeecreations
-- [Privacy Policy](https://maybeecreations.com/privacy)
-- [Terms of Service](https://maybeecreations.com/terms)
-- [Refund Policy](https://maybeecreations.com/refund)
-- [Shipping Policy](https://maybeecreations.com/shipping)
-- [Contact](https://maybeecreations.com/contact)
-- [Sitemap](https://maybeecreations.com/sitemap.xml)
+- [Privacy Policy](https://www.maybeecreations.com/privacy)
+- [Terms of Service](https://www.maybeecreations.com/terms)
+- [Refund Policy](https://www.maybeecreations.com/refund)
+- [Shipping Policy](https://www.maybeecreations.com/shipping)
+- [Contact](https://www.maybeecreations.com/contact)
+- [Sitemap](https://www.maybeecreations.com/sitemap.xml)

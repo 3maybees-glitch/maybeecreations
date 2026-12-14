@@ -32,7 +32,7 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://maybeecreations.com/sitemap.xml
+Sitemap: https://www.maybeecreations.com/sitemap.xml
 
 # Machine-readable site summary for LLMs
-# https://maybeecreations.com/llms.txt
+# https://www.maybeecreations.com/llms.txt
