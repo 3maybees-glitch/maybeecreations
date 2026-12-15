@@ -1,22 +1,88 @@
 import type { CategoryKey } from "@/data/categories";
+import { seoStories } from "@/data/seoStories";
 
 export interface StoryProductLink {
   label: string;
   url: string;
 }
 
+export interface StoryFaqItem {
+  question: string;
+  answer: string;
+}
+
+export type StoryBlock =
+  | { type: "heading"; level: 2 | 3; text: string }
+  | { type: "paragraph"; text: string }
+  | { type: "list"; ordered: boolean; items: string[] }
+  | { type: "faq"; question: string; answer: string };
+
 export interface Story {
   slug: string;
   title: string;
   subtitle: string;
   excerpt: string;
+  /** SEO meta description; falls back to excerpt when omitted. */
+  metaDescription?: string;
   publishedAt: string;
   category: CategoryKey;
   image: string;
   readingMinutes: number;
   paragraphs: string[];
+  /** Structured article body; when set, rendered instead of paragraphs. */
+  blocks?: StoryBlock[];
+  faq?: StoryFaqItem[];
+  wordCount?: number;
   productLink?: StoryProductLink;
   categoryPath: string;
+}
+
+export function getStoryDescription(story: Story): string {
+  return story.metaDescription ?? story.excerpt;
+}
+
+export function getStoryFaq(story: Story): StoryFaqItem[] {
+  if (story.faq?.length) {
+    return story.faq;
+  }
+  return (
+    story.blocks
+      ?.filter((block): block is Extract<StoryBlock, { type: "faq" }> => block.type === "faq")
+      .map((block) => ({ question: block.question, answer: block.answer })) ?? []
+  );
+}
+
+export function getStoryPlainText(story: Story): string {
+  if (story.blocks?.length) {
+    return story.blocks
+      .map((block) => {
+        switch (block.type) {
+          case "heading":
+            return block.text;
+          case "paragraph":
+            return block.text;
+          case "list":
+            return block.items.join(" ");
+          case "faq":
+            return `${block.question} ${block.answer}`;
+          default:
+            return "";
+        }
+      })
+      .join(" ");
+  }
+  return story.paragraphs.join(" ");
+}
+
+export function getStoryWordCount(story: Story): number {
+  if (story.wordCount) {
+    return story.wordCount;
+  }
+  return getStoryPlainText(story).split(/\s+/).filter(Boolean).length;
+}
+
+export function storyUsesStructuredBody(story: Story): boolean {
+  return Boolean(story.blocks?.length);
 }
 
 export const STORIES_INDEX_TITLE = "Stories";
@@ -89,6 +155,7 @@ export const stories: Story[] = [
       "Two hundred fifty years is a long time. It is also a short one. The story is still being written. We are honored to help your family read the earlier chapters — and wonder about the ones ahead.",
     ],
   },
+  ...seoStories,
 ];
 
 export function getStoryBySlug(slug: string): Story | undefined {
