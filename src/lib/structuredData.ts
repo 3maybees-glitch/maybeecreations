@@ -1,5 +1,10 @@
 import { categories } from "@/data/categories";
-import type { Story } from "@/data/stories";
+import {
+  getStoryDescription,
+  getStoryFaq,
+  getStoryWordCount,
+  type Story,
+} from "@/data/stories";
 import {
   DEFAULT_DESCRIPTION,
   HOME_TITLE_FULL,
@@ -138,7 +143,7 @@ export function articleSchema(story: Story) {
     "@type": "Article",
     "@id": `${url}#article`,
     headline: story.title,
-    description: story.excerpt,
+    description: getStoryDescription(story),
     image: [story.image],
     datePublished: story.publishedAt,
     dateModified: story.publishedAt,
@@ -159,7 +164,7 @@ export function articleSchema(story: Story) {
     mainEntityOfPage: { "@id": `${url}#webpage` },
     articleSection: category?.name ?? "Stories",
     inLanguage: "en-US",
-    wordCount: story.paragraphs.join(" ").split(/\s+/).length,
+    wordCount: getStoryWordCount(story),
     timeRequired: `PT${story.readingMinutes}M`,
   };
 }
@@ -216,13 +221,15 @@ export function categoryPageSchemas(
 
 export function storyPageSchemas(story: Story) {
   const path = `/stories/${story.slug}`;
+  const description = getStoryDescription(story);
+  const faqs = getStoryFaq(story);
 
   return buildGraph([
     organizationSchema(),
     webSiteSchema(),
     webPageSchema({
       title: `${story.title} — Stories | ${SITE_NAME}`,
-      description: story.excerpt,
+      description,
       path,
     }),
     breadcrumbSchema([
@@ -231,6 +238,7 @@ export function storyPageSchemas(story: Story) {
       { name: story.title, path },
     ]),
     articleSchema(story),
+    ...(faqs.length ? [faqPageSchema(faqs)] : []),
   ]);
 }
 

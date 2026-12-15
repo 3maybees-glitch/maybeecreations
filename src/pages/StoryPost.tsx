@@ -3,7 +3,13 @@ import { ArrowLeft, Compass, ExternalLink, Map } from "lucide-react";
 import { StoriesPageLayout } from "@/components/StoriesPageLayout";
 import { Button } from "@/components/ui/button";
 import { categories } from "@/data/categories";
-import { getStoryBySlug } from "@/data/stories";
+import { StoryBody } from "@/components/StoryBody";
+import {
+  getStoryDescription,
+  getStoryFaq,
+  getStoryBySlug,
+  storyUsesStructuredBody,
+} from "@/data/stories";
 import { usePageSeo } from "@/hooks/usePageSeo";
 import { SITE_NAME } from "@/lib/pageMeta";
 import { storyPageSchemas } from "@/lib/structuredData";
@@ -15,7 +21,7 @@ const StoryPost = () => {
   const meta = story
     ? {
         title: `${story.title} — Stories | ${SITE_NAME}`,
-        description: story.excerpt,
+        description: getStoryDescription(story),
         path: `/stories/${story.slug}`,
         type: "article" as const,
         publishedTime: story.publishedAt,
@@ -87,11 +93,15 @@ const StoryPost = () => {
             )}
           </div>
 
-          <div className="prose prose-stone prose-lg max-w-none prose-headings:font-display prose-headings:text-primary prose-p:text-foreground/90 prose-p:leading-relaxed prose-a:text-accent">
-            {story.paragraphs.map((paragraph) => (
-              <p key={paragraph.slice(0, 48)}>{paragraph}</p>
-            ))}
-          </div>
+          {storyUsesStructuredBody(story) && story.blocks ? (
+            <StoryBody blocks={story.blocks} faq={getStoryFaq(story)} />
+          ) : (
+            <div className="prose prose-stone prose-lg max-w-none prose-headings:font-display prose-headings:text-primary prose-p:text-foreground/90 prose-p:leading-relaxed prose-a:text-accent">
+              {story.paragraphs.map((paragraph) => (
+                <p key={paragraph.slice(0, 48)}>{paragraph}</p>
+              ))}
+            </div>
+          )}
 
           <div className="ink-divider my-10" />
 

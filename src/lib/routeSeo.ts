@@ -1,5 +1,5 @@
 import { homeFaqs } from "@/data/faqs";
-import { getStoryBySlug, stories } from "@/data/stories";
+import { getStoryBySlug, getStoryDescription, stories } from "@/data/stories";
 import { pageMeta, SITE_NAME, type PageMeta } from "@/lib/pageMeta";
 import {
   faithRealmItemList,
@@ -230,7 +230,7 @@ export function getRouteSeo(pathname: string): RouteSeo {
       return {
         meta: {
           title: `${story.title} — Stories | ${SITE_NAME}`,
-          description: story.excerpt,
+          description: getStoryDescription(story),
           path: `/stories/${story.slug}`,
           type: "article",
           publishedTime: story.publishedAt,
